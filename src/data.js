@@ -18,12 +18,14 @@ export const perfil = {
 export const redes = [
   { nombre: 'GitHub',   url: 'https://github.com/lionelhuamanilevano' },
   { nombre: 'LinkedIn', url: 'https://www.linkedin.com/in/lionel-henrry-huamani-levano-00a6ba357' },
+  { nombre: 'X',        url: 'https://x.com/henrry_lhl' },
   { nombre: 'Email',    url: 'mailto:lionelhenrryhuamanilevano@gmail.com' },
 ]
 
 export const sobreMi = [
   'Soy desarrollador de software interesado en la tecnología y en la creación de soluciones digitales. Disfruto desarrollar aplicaciones, resolver problemas y transformar ideas en proyectos funcionales.',
   'Durante mi formación he participado en proyectos de desarrollo frontend y backend, trabajando con tecnologías como Angular, Java, Spring Boot y bases de datos SQL.',
+  'Estudio Análisis de Sistemas en el Instituto de Educación Superior Tecnológico Privado Valle Grande.',
   'También he trabajado con arquitecturas de microservicios, desarrollo de APIs REST, pruebas unitarias y procesos de integración continua (CI/CD).',
   'Me considero una persona comprometida, curiosa y en constante aprendizaje, con interés en seguir creciendo profesionalmente y afrontar nuevos desafíos tecnológicos.',
 ]

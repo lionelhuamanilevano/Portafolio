@@ -24,6 +24,13 @@ function IconMail() {
     </svg>
   )
 }
+function IconX() {
+  return (
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3L12 14.6 5.5 22H2.3l7.3-8.4L1.8 2h6.5l4.5 6.9L18.9 2Zm-1.1 17.9h1.7L7.2 4H5.4l12.4 15.9Z" />
+    </svg>
+  )
+}
 
 const ROLES = [
   'Desarrollador Full Stack',
@@ -32,7 +39,7 @@ const ROLES = [
   'Entusiasta de Blockchain',
 ]
 
-const ICON_MAP = { GitHub: <IconGitHub />, LinkedIn: <IconLinkedIn />, Email: <IconMail /> }
+const ICON_MAP = { GitHub: <IconGitHub />, LinkedIn: <IconLinkedIn />, X: <IconX />, Email: <IconMail /> }
 
 export default function Hero() {
   const rolAnimado = useTypewriter(ROLES)
